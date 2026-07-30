@@ -1,0 +1,12 @@
+node_modules/
+.next/
+.tmp-packages/
+tsconfig.tsbuildinfo
+dist/
+coverage/
+.env
+*.log
+*.json.gz
+backups/
+.DS_Store
+Thumbs.db
